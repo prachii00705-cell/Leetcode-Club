@@ -1,15 +1,24 @@
 /*
- * DATE: 30/12/2026
+ * DATE: 12/12/2026
  *
- * PROBLEM LINK: 
+ * PROBLEM LINK: https://leetcode.com/problems/longest-common-prefix/
  * PROBLEM STATEMENT: 
+    Write a function to find the longest common prefix string amongst an array of strings.
+     If there is no common prefix, return an empty string "".
+     Example 1:
+     Input: strs = ["flower","flow","flight"]
+     Output: "fl"
+     Example 2:
+     Input: strs = ["dog","racecar","car"]
+     Output: ""
+     Explanation: There is no common prefix among the input strings.
  *
  * ----------------------------------------
  * 
  * ----------------------------------------
  *
  * INSIGHTS GAINED FROM THIS QUESTION:
- * 
+ * the logic i used here is that i took the first string as a reference and iterated through each character of the first string and compared it with the corresponding character of all other strings, if any character doesn't match or if we reach the end of any string, we return the substring from the start to the current index. If we finish iterating through the first string without any mismatch, we return the first string as the longest common prefix.
  *
  * ----------------------------------------
  * 
